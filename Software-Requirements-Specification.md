@@ -15,7 +15,6 @@
 ## 2. Overall Description
 
 ### 2.1 Use-Case-Diagramm
-![](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1#G1_JWa2M2oFrV3qcLhdVVkLck9_lnV9JH7)
 
 ## 3. Specific Requirements
 
@@ -85,7 +84,7 @@
 ## 2. Overall Description
 
 ### 2.1 Use-Case-Diagram
-
+![](https://share.kronox.me/index.php/s/zxjdpaq9iGEJk6c/preview)
 
 ## 3. Specific Requirements
 
