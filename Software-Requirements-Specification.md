@@ -119,43 +119,44 @@ For this purpose, well-known games are combined with contents being learned. In 
 Concealed from the user, a unified management of all data by the staff team is of course also necessary. For this purpose, there is a separate administration area in which user data as well as flashcard and deck data can be maintained in its entirety.
 
 ### 3.2 Usability
-
+[tbd]
 #### 3.2.1 <Usability Requirement One>
-
+[tbd]
 ### 3.3 Reliability
-
+[tbd]
 #### 3.3.1 <Reliability Requirement One>
-
+[tbd]
 ### 3.4 Performance
-
+[tbd]
 #### 3.4.1 <Performance Requirement One>
-
+[tbd]
 ### 3.5 Supportability
-
+[tbd]
 #### 3.5.1 <Supportability Requirement One>
-
+[tbd]
 ### 3.6 Design Constraints
-
+[tbd]
 #### 3.6.1 <Design Constraint One>
-
+[tbd]
 ### 3.7 On-line User Documentation and Help System Requirements
-
+[tbd]
 ### 3.8 Purchased Components
-
+[tbd]
 ### 3.9 Interfaces
-
+[tbd]
 #### 3.9.1 User Interfaces
-
+[tbd]
 #### 3.9.2 Hardware Interfaces
-
+[tbd]
 #### 3.9.3 Software Interfaces
-
+[tbd]
 #### 3.9.4 Communications Interfaces
-
+[tbd]
 ### 3.10 Licensing Requirements
-
+[tbd]
 ### 3.11 Legal, Copyright, and Other Notices
-
+[n/a]
 ### 3.12 Applicable Standards
-
+[tbd]
 ## 4. Supporting Information
+[tbd]
