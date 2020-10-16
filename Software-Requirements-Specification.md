@@ -95,7 +95,12 @@ This includes setting the name and the actual content of the flashcards. The con
 Flashcards are assigned to decks.
 A deck serves as a higher-level structuring unit, to which further metadata can be assigned. This allows a precise handling of all flashcards, as well as sorting, filtering  and searching.
 
-#### 3.1.6 Community 
+#### 3.1.6 Community
+With the option of making the flashcards also online available, users are part of a globally connected community. 
+Users have the possibility to 
+share their own portfolio with others and access a huge collection of learning materials themselves.
+
+By providing the decks, users can rate and categorize them. The rating enables the user to evaluate the quality of the accessible content. Thus, a large amount of flawless learning material is available for all future generations.
 
 #### 3.1.7 Groups 
 
