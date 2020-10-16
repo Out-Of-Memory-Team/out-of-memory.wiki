@@ -73,6 +73,9 @@ Comprehensive flashcard editor.
 ### 3.1 Functionality
 
 #### 3.1.1 Information / Landing Page 
+When first entering the site, the user should be introduced to the general concept of our product. At this point he will also be given the opportunity to either register for the service or sign in with an existing account.
+
+Moreover, the site contains additional information about the project, such as team members and the further development roadmap.
 
 #### 3.1.2 User Management 
 
