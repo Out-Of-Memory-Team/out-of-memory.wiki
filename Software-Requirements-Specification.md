@@ -77,13 +77,23 @@ When first entering the site, the user should be introduced to the general conce
 
 Moreover, the site contains additional information about the project, such as team members and the further development roadmap.
 
-#### 3.1.2 User Management 
+#### 3.1.2 User Management
+The registration process allows the user to create a new account, which after logging in will give him access to the functionality of the service.
+
+Subsequently, the user should also have the possibility to change the data of his own account.
+In order to comply with data protection regulations, it is of course also possible to delete your own account.
 
 #### 3.1.3 Dashboard
+A general overview page for the registered user summarizing the essential functionalities and providing navigation to the respective sub-pages.
 
-#### 3.1.4 Flashcard Editor 
+#### 3.1.4 Flashcard Editor
+An extensive editor which allows the user to create and edit his own flashcards.
 
-#### 3.1.5 Flashcard Management 
+This includes setting the name and the actual content of the flashcards. The content is composed of a front and back, which may contain formatted text as well as graphics.
+
+#### 3.1.5 Flashcard Management
+Flashcards are assigned to decks.
+A deck serves as a higher-level structuring unit, to which further metadata can be assigned. This allows a precise handling of all flashcards, as well as sorting, filtering  and searching.
 
 #### 3.1.6 Community 
 
