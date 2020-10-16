@@ -102,7 +102,10 @@ share their own portfolio with others and access a huge collection of learning m
 
 By providing the decks, users can rate and categorize them. The rating enables the user to evaluate the quality of the accessible content. Thus, a large amount of flawless learning material is available for all future generations.
 
-#### 3.1.7 Groups 
+#### 3.1.7 Groups
+Besides being a part of the public community, the group functionality also offers users the possibility of collaboration in closed groups, such as classes or study groups.
+
+Groups are also able to create decks, which are associated to the group and not to a single user. Thus each group member has the ability to make changes, create or delete cards.
 
 #### 3.1.8 Basic Learning Functionality 
 
