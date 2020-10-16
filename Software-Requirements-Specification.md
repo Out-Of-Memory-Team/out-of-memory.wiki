@@ -107,11 +107,16 @@ Besides being a part of the public community, the group functionality also offer
 
 Groups are also able to create decks, which are associated to the group and not to a single user. Thus each group member has the ability to make changes, create or delete cards.
 
-#### 3.1.8 Basic Learning Functionality 
+#### 3.1.8 Basic Learning Functionality
+Of course an flashcard system also provides the possibility to learn with the created flashcards. For this purpose we use the standard learning methodology.
 
 #### 3.1.9 Gamification
+In addition to the standard learning methods, a playful approach is also offered to memorize the flashcards.
+
+For this purpose, well-known games are combined with contents being learned. In order to further increase motivation, we also offer activities in which the level of knowledge can be assessed in competitive multiplayer games with other users.
 
 #### 3.1.10 Administration
+Concealed from the user, a unified management of all data by the staff team is of course also necessary. For this purpose, there is a separate administration area in which user data as well as flashcard and deck data can be maintained in its entirety.
 
 ### 3.2 Usability
 
