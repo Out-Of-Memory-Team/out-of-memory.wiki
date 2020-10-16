@@ -1,6 +1,5 @@
 ## Table of Contents
 
-- [Table of contents](#table-of-contents)
 - [Introduction](#1-introduction)
     - [Purpose](#11-purpose)
     - [Scope](#12-scope)
@@ -8,7 +7,7 @@
     - [References](#14-references)
     - [Overview](#15-overview)
 - [Overall Description](#2-overall-description)
-    - [Use Case Diagram](#21-use-case-diagram)
+    - [Use-Case-Diagram](#21-use-case-diagram)
 - [Specific Requirements](#3-specific-requirements)
     - [Functionality](#31-functionality)
     - [Usability](#32-usability)
