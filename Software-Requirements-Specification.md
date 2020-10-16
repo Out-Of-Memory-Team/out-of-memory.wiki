@@ -29,27 +29,68 @@
 ## 1. Introduction
 
 ### 1.1 Purpose
+This document should be a detailed description of our software project "Out-Of-Memory" with all essential features, requirements and specifications.
+It contains all design decisions, functionalities and non-functional requirements that were defined and discussed in advance. In addition, the document also mainly describes the behavior and use cases of our software artifact. 
 
 ### 1.2 Scope
-
+Our goal is to develop a vocabulary application that is available to pupils and students at no cost and paves the way to better grades. This application should implement all basic functionalities of a standard flashcard system. These will be discussed in detail later. In addition, it should offer innovative new learning methods and make the process of learning enjoyable and diversified.
 
 ### 1.3 Definitions, Acronyms and Abbreviations
+[tbd]
 
 ### 1.4 References
-
+[tbd]
 
 ### 1.5 Overview
+In the following the use cases are shown in a specific use case diagram. Furthermore, all requirements and design decisions are now broken down and highlighted in detail.
 
 ## 2. Overall Description
 
-### 2.1 Use-Case-Diagram
+### 2.1 Vision
+Out Of Memory is designed to support every student in his or her daily learning routine, in order to prevent exmatriculation.
+
+Who is not familiar with this situation? Once again you are faced with a boring marketing exam and forced to memorize 400+ slides with definitions.
+We want to counteract this playfully. We implement this by offering the students & pupils a pleasant and simple play and learning experience with our application.
+
+Create your own learning cards for your most hated subject. Let your friends or fellow students revise or rate them.
+
+Test your knowledge in the new Battle-Royal mode or in a brutal one-on-one à la QuizDuel.
+
+Generally speaking Out Of Memory aims to provide the following features:
+
+Create your own flashcards.
+Form groups with your friends for your classes.
+Share your cards with other users.
+Unlock great achievements.
+Compete with others.
+Comprehensive flashcard editor.
+
+### 2.2 Use-Case-Diagram
 ![](https://share.kronox.me/index.php/s/zxjdpaq9iGEJk6c/preview)
 
 ## 3. Specific Requirements
 
 ### 3.1 Functionality
 
-#### 3.1.1 <Functional Requirement One>
+#### 3.1.1 Information / Landing Page 
+
+#### 3.1.2 User Management 
+
+#### 3.1.3 Dashboard
+
+#### 3.1.4 Flashcard Editor 
+
+#### 3.1.5 Flashcard Management 
+
+#### 3.1.6 Community 
+
+#### 3.1.7 Groups 
+
+#### 3.1.8 Basic Learning Functionality 
+
+#### 3.1.9 Gamification
+
+#### 3.1.10 Administration
 
 ### 3.2 Usability
 
