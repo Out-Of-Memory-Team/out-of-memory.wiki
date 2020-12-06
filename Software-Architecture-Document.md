@@ -37,7 +37,7 @@ Revision History
 # Software Architecture Document
 
 ## 1. Introduction
-The introduction of the **Software Architecture Document **should provide an overview of the entire **Software Architecture Document**. It should include the purpose, scope, definitions, acronyms, abbreviations, references, and overview of the **Software Architecture Document**.
+The introduction of the **Software Architecture Document** should provide an overview of the entire **Software Architecture Document**. It should include the purpose, scope, definitions, acronyms, abbreviations, references, and overview of the **Software Architecture Document**.
 
 ### 1.1 Purpose
 The purpose of this document is to describe our used software architecture for this project. This document is intended to give software developers and all interested parties (stakeholders) an understanding of the functionality and structure of the final product. In this document we consider all architectural layers, views and their structure and usage.
