@@ -57,7 +57,7 @@ We start by looking at the architectural representation, followed by the goals a
 
 ## 2. Architectural Representation
 The following picture shows the Architectural Representation of our project. We're using the Spring MVC Framework:
-![architectural design]()
+![architectural design](https://github.com/Out-Of-Memory-Team/out-of-memory/blob/development/oom-architecture.jpg?raw=true)
 
 ## 3. Architectural Goals and Constraints
 Our project is based on the MVC (Model, View, Controller) principle. The view part or the frontend is done by the Angular Framework, which communicates with our backend via so-called services. In addition, we implement the authentication and authorization in the backend as default and then the frontend can access the data and services via a so-called "JWT" (JSON Web Token). Spring lets us implement models that are represented as JPA objects (Java Persistence API) and can thus be mapped 1 to 1 to database entities. By the way the repositories work, we can access these database entities with CRUD based calls. The controllers are communicating with the frontend by REST calls, so they can change and create objects of the models which then can be displayed in the frontend again.
@@ -72,27 +72,33 @@ Our use-case specifications can be found here:
 ## 5. Logical View
 
 ### 5.1 Overview
+The following diagram shows our software packages and backend design in UML format.
 
 ### 5.2 Architecturally Significant Design Packages
-TODO: Describe every class in our backend-project
-
-## 6. Process View
-
-## 7. Deployment View
-
-## 8. Implementation View
-
-### 8.1 Overview
-
-### 8.2 Layers
-
-## 9. Data View (optional)
-### 9.1 UML Class Diagram
 ![UML Class Diagram](https://github.com/Out-Of-Memory-Team/out-of-memory/blob/development/oom-uml.png?raw=true)
 
-### 9.2 Database Diagram
-![Database-Diagram]()
+## 6. Process View
+n/a
+
+## 7. Deployment View
+n/a
+
+## 8. Implementation View
+n/a
+
+### 8.1 Overview
+n/a
+
+### 8.2 Layers
+n/a
+
+## 9. Data View (optional)
+
+### 9.1 Database Diagram
+![Database-Diagram](https://github.com/Out-Of-Memory-Team/out-of-memory/blob/development/oom-db.png)
 
 ## 10. Size and Performance
+n/a
 
 ## 11. Quality
+n/a
