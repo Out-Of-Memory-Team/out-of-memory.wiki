@@ -66,7 +66,7 @@ Compete with others.
 Comprehensive flashcard editor.
 
 ### 2.2 Use-Case-Diagram
-![](https://share.kronox.me/index.php/s/zxjdpaq9iGEJk6c/preview)
+![](https://github.com/Out-Of-Memory-Team/out-of-memory/blob/development/use-case-diagram.jpg?raw=true)
 
 ## 3. Specific Requirements
 
