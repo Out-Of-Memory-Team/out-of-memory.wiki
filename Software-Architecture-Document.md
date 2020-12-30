@@ -63,7 +63,7 @@ The following picture shows the Architectural Representation of our project. We'
 Our project is based on the MVC (Model, View, Controller) principle. The view part or the frontend is done by the Angular Framework, which communicates with our backend via so-called services. In addition, we implement the authentication and authorization in the backend as default and then the frontend can access the data and services via a so-called "JWT" (JSON Web Token). Spring lets us implement models that are represented as JPA objects (Java Persistence API) and can thus be mapped 1 to 1 to database entities. By the way the repositories work, we can access these database entities with CRUD based calls. The controllers are communicating with the frontend by REST calls, so they can change and create objects of the models which then can be displayed in the frontend again.
 
 ## 4. Use-Case View
-![use-case-diagram](https://share.kronox.me/index.php/s/zxjdpaq9iGEJk6c/preview)
+![use-case-diagram](https://github.com/Out-Of-Memory-Team/out-of-memory/blob/development/use-case-diagram.jpg?raw=true)
 
 ### 4.1 Use-Case Realizations
 Our use-case specifications can be found here:
