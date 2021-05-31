@@ -591,3 +591,6 @@ We want to keep over [XX]% code coverage.
 ## 13. Management Process and Procedures
 
 n/a
+
+## 14. Metrics Analysis
+We link here to our blogpost on this topic: https://blog.oom.butane.dev/index.php/2021/05/31/devblog-17-metrics/
