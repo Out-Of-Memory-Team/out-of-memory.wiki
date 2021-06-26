@@ -1,13 +1,5 @@
 # Test Plan
-{: .no_toc }
-
 ## Table of contents
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
-
 - [1. Introduction](#1-introduction)
   * [1.1 Purpose](#11-purpose)
   * [1.2 Scope](#12-scope)
