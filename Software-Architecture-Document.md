@@ -50,7 +50,9 @@ This document is limited to all information regarding the structure and implemen
 |-----------|-----------|
 
 ### 1.4 References
-t.b.c
+| References | Date |
+| ---------- | ---- |
+| [SRS](https://github.com/Out-Of-Memory-Team/out-of-memory/wiki/Software-Requirements-Specification) | 26.06.2021 |
 
 ### 1.5 Overview
 We start by looking at the architectural representation, followed by the goals and constraints, the different views of the project (like Use-Case view, logical view, etc.), size, performance and quality.
@@ -81,7 +83,7 @@ The following diagram shows our software packages and backend design in UML form
 n/a
 
 ## 7. Deployment View
-n/a
+The application is divided into frontend and backend. In the end, both parts exist as Docker images that can be downloaded. The bottom line is that anyone can deploy it as a web server on their machine. All you have to do is follow the instructions and you have a persistent database, the frontend and the backend.
 
 ## 8. Implementation View
 n/a
@@ -98,7 +100,7 @@ n/a
 ![Database-Diagram](https://github.com/Out-Of-Memory-Team/out-of-memory/blob/master/oom-db.png)
 
 ## 10. Size and Performance
-n/a
+See [SRS](https://github.com/Out-Of-Memory-Team/out-of-memory/wiki/Software-Requirements-Specification).
 
 ## 11. Quality
 n/a
