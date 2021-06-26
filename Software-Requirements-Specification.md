@@ -39,7 +39,9 @@ Our goal is to develop a vocabulary application that is available to pupils and 
 [tbd]
 
 ### 1.4 References
-[tbd]
+| References | Date |
+| ---------- | ---- |
+| [Bloglink](https://blog.oom.butane.dev/index.php/category/dev-blog/) | 09.10.2020 |
 
 ### 1.5 Overview
 In the following the use cases are shown in a specific use case diagram. Furthermore, all requirements and design decisions are now broken down and highlighted in detail.
@@ -66,7 +68,7 @@ Compete with others.
 Comprehensive flashcard editor.
 
 ### 2.2 Use-Case-Diagram
-![](https://github.com/Out-Of-Memory-Team/out-of-memory/blob/development/use-case-diagram.jpg?raw=true)
+![](https://github.com/Out-Of-Memory-Team/out-of-memory/blob/master/use-case-diagram.jpg)
 
 ## 3. Specific Requirements
 
