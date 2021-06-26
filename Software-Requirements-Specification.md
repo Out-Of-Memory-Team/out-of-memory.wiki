@@ -118,7 +118,7 @@ Besides being a part of the public community, the group functionality also offer
 
 Groups are also able to create decks, which are associated to the group and not to a single user. Thus each group member has the ability to make changes, create or delete cards.
 
-[UC: Manage Groups](https://github.com/Out-Of-Memory-Team/out-of-memory/tree/master/documentation/UC/manageGroups)
+[UC: Manage Groups](https://github.com/Out-Of-Memory-Team/out-of-memory/blob/master/documentation/UC/manageGroups/uc_manageGroups.md)
 
 #### 3.1.8 Basic Learning Functionality
 Of course an flashcard system also provides the possibility to learn with the created flashcards. For this purpose we use the standard learning methodology.
