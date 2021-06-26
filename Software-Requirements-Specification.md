@@ -155,8 +155,9 @@ To make life easier for new developers, we have agreed on the following coding c
 - Frontend: TypeScript code should be based on Google's TypeScript Style Guide.
 
 ### 3.6 Design Constraints
-Since we are bound to frameworks like Spring Boot MVC and Angular, as mentioned earlier, we can only move architecturally and design-wise within the frameworks. 
+Since we are bound to frameworks like Spring Boot MVC and Angular, as mentioned earlier, we can only move architecturally and design-wise within the frameworks. For the persistence of the data we use a PostgreSQL database.
 Of course, for additional functions such as authorization or authentication, it is possible to choose certain other design approaches, but experience shows that it is better and faster to make full use of the frameworks used.
+Furthermore, we use GitHub Actions as CI/CD pipeline. For this, different steps are introduced that are executed before the final product is deployed. With Maven we build the backend, for the frontend we use npm. Both parts are then merged to a Dockerfile and uploaded as images to our Artifactory JFrog. 
 
 ### 3.7 On-line User Documentation and Help System Requirements
 At this point we refer to our blogpost (1.4 References). There you can find all kinds of information about installing and using our system. Or click through our GitHub.
