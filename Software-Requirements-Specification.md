@@ -41,7 +41,7 @@ Our goal is to develop a vocabulary application that is available to pupils and 
 ### 1.4 References
 | References | Date |
 | ---------- | ---- |
-| [Bloglink](https://blog.oom.butane.dev/index.php/category/dev-blog/) | 09.10.2020 |
+| [OOM-Blog](https://blog.oom.butane.dev/index.php/category/dev-blog/) | 09.10.2020 |
 
 ### 1.5 Overview
 In the following the use cases are shown in a specific use case diagram. Furthermore, all requirements and design decisions are now broken down and highlighted in detail.
