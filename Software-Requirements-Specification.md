@@ -36,7 +36,7 @@ It contains all design decisions, functionalities and non-functional requirement
 Our goal is to develop a vocabulary application that is available to pupils and students at no cost and paves the way to better grades. This application should implement all basic functionalities of a standard flashcard system. These will be discussed in detail later. In addition, it should offer innovative new learning methods and make the process of learning enjoyable and diversified.
 
 ### 1.3 Definitions, Acronyms and Abbreviations
-[tbd]
+OOM : Out-Of-Memory
 
 ### 1.4 References
 | References | Date |
